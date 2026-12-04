@@ -1,0 +1,5 @@
+Data da conversão: 28/11/2026
+Arquivos .mbox: 4
+Mensagens lidas: 12573 | Elegíveis: 11940 | Selecionadas: 500
+Seleção: aleatória (semente 42)
+Descartadas: sem_from=0, sem_return_path=6, rotulo_excluido=15, duplicado=612, ilegivel=0
