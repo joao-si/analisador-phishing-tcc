@@ -1,0 +1,19 @@
+# Dados de e-mail (contêm dados pessoais e/ou conteúdo malicioso): NUNCA publicar
+dataset/
+dataset_antigo/
+fontes/
+*.eml
+*.mbox
+*.tar
+*.zip
+
+# Cache e arquivos locais
+__pycache__/
+*.pyc
+lista_phishing_pot.json
+.env
+*.key
+
+# Prints e rascunhos
+*.png
+*.jpg
